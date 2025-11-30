@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Customer Feedback Form</title>
+</head>
+<body>
+  <h1 id="title">Customer Feedback Form</h1>
+  <p id="description">We value your feedback! Please take a minute to help us improve our services.</p>
+
+  <form id="survey-form">
+    <label id="name-label" for="name">Full Name:</label><br>
+    <input id="name" type="text" placeholder="Enter your full name" required><br><br>
+
+    <label id="email-label" for="email">Email:</label><br>
+    <input id="email" type="email" placeholder="Enter your email" required><br><br>
+
+    <label id="number-label" for="number">Age:</label><br>
+    <input id="number" type="number" min="10" max="100" placeholder="Enter your age"><br><br>
+
+    <label for="dropdown">Which service did you use?</label><br>
+    <select id="dropdown" required>
+      <option value="">Select an option</option>
+      <option value="delivery">Online Delivery</option>
+      <option value="store">In-Store Purchase</option>
+      <option value="support">Customer Support</option>
+    </select><br><br>
+
+    <p>How satisfied are you with our service?</p>
+    <input type="radio" id="very-satisfied" name="satisfaction" value="very-satisfied">
+    <label for="very-satisfied">Very Satisfied</label><br>
+
+    <input type="radio" id="satisfied" name="satisfaction" value="satisfied">
+    <label for="satisfied">Satisfied</label><br>
+
+    <input type="radio" id="unsatisfied" name="satisfaction" value="unsatisfied">
+    <label for="unsatisfied">Unsatisfied</label><br><br>
+
+    <p>What did you like most? (Select all that apply)</p>
+    <input type="checkbox" id="quality" value="quality">
+    <label for="quality">Product Quality</label><br>
+
+    <input type="checkbox" id="speed" value="speed">
+    <label for="speed">Service Speed</label><br>
+
+    <input type="checkbox" id="support" value="support">
+    <label for="support">Customer Support</label><br><br>
+
+    <label for="comments">Additional Comments:</label><br>
+    <textarea id="comments" placeholder="Share your thoughts..." rows="4" cols="40"></textarea><br><br>
+
+    <button id="submit" type="submit">Submit Feedback</button>
+  </form>
+</body>
+</html>
